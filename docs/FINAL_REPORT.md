@@ -4326,12 +4326,4 @@ Official documentation for the libraries and tools was used as a technical refer
 
 ### Appendix. Test Accounts and Video Demo
 
-Video Demo: https://youtu.be/0MjZ50ZEYAs User Accounts:
-
-Admin:
-
-## Appendix — Test Accounts and Video Demo
-
-- **Video demo:** [Watch the Quiz Game demonstration](https://youtu.be/0MjZ50ZEYAs)
-- **Test accounts:** Account email addresses/user IDs and passwords are intentionally excluded from this GitHub Markdown file. Refer to the PDF report appendix for the demo credentials.
-- **Security:** Do not commit real credentials, passwords, access tokens, or secrets to the GitHub repository.
+Video Demo: https://youtu.be/0MjZ50ZEYAs 
